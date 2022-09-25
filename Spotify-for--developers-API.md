@@ -12,20 +12,21 @@ On the Get Artist's Albums interface, scroll down and select Get token option
 
 ### Request Token
 On the scope tab proceed with Request token
+![image](https://user-images.githubusercontent.com/85394343/192130754-e8052f81-710b-448d-b109-412654339bb6.png)
 
-### Log in
+### 1. Log in
 You will be prompted to log in (if you already logged in, you won't be prompted)
 ![image](https://user-images.githubusercontent.com/85394343/192131264-20cbc84f-f315-4d66-9c2d-3abaeb5a671a.png)
 
-### Spotify for developers: console
+### 2. Spotify for developers: console
 Once you log in , Spotify for developers: console will pop up, click on agree.
 ![log in process](https://user-images.githubusercontent.com/85394343/192131117-b03abd5d-9c6a-40c6-b91c-774a32443e09.png)
 
-### Get Artist's Albums interface
+### 3. Get Artist's Albums interface
 You will be reverted to the Get Artist's Albums interface with the Oauth token( highlighted in yellow)
 ![tempsnip](https://user-images.githubusercontent.com/85394343/192131514-e6b8ba0e-09c5-43c6-b586-15b8b7bcac29.png)
 
-### OAuth Token as a virtual environment variable
+### 4. OAuth Token as a virtual environment variable
 Proceed to [Set up OAuth Token as a virtual environment variable](https://github.com/symonkipkemei/album_search_spotify/wiki/Set-up-OAuth-Token-as-a-virtual-environment-variable)
 
 
