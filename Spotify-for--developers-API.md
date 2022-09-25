@@ -13,14 +13,14 @@
 ![image](https://user-images.githubusercontent.com/85394343/192130754-e8052f81-710b-448d-b109-412654339bb6.png)
 
 
-## 5. You will be prompted to log in
+## 5. You will be prompted to log in (if you already logged in, you won't be prompted)
 ![image](https://user-images.githubusercontent.com/85394343/192131264-20cbc84f-f315-4d66-9c2d-3abaeb5a671a.png)
 
-### 5. You will be required to log in
+### 5. Once you log in , Spotify for developers: console will pop up, click on agree.
 ![log in process](https://user-images.githubusercontent.com/85394343/192131117-b03abd5d-9c6a-40c6-b91c-774a32443e09.png)
 
-### 6.Copy the token
-![image](https://user-images.githubusercontent.com/85394343/192131144-3e0ebe68-3b10-457f-a7f7-bfd02ce3c347.png)
+### 6.You will be reverted to the Get Artist's Albums interface with the Oauth token( highlighted in yellow)
+![tempsnip](https://user-images.githubusercontent.com/85394343/192131514-e6b8ba0e-09c5-43c6-b586-15b8b7bcac29.png)
 
 
 
