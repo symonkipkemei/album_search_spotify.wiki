@@ -12,7 +12,6 @@ On the Get Artist's Albums interface, scroll down and select Get token option
 
 ### Request Token
 On the scope tab proceed with Request token
-![image](https://user-images.githubusercontent.com/85394343/192130754-e8052f81-710b-448d-b109-412654339bb6.png)
 
 ### Log in
 You will be prompted to log in (if you already logged in, you won't be prompted)
