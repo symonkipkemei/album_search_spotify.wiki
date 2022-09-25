@@ -21,7 +21,8 @@ unset OAUTH_TOKEN
 ### 3. Activate section
  1. Scroll to the bottom of the activate script
  2. Hardcode the value of the environment variable (OAUTH_TOKEN) you declared in the deactivate section.
- 3. The value of the variable will be the token derived from (spotify API)[https://github.com/symonkipkemei/album_search_spotify/wiki/Get-OAuth-Token-from-spotify-API]
+ 3. The value of the variable will be the token derived from spotify API below.
+
 
 ```
 export OAUTH_TOKEN="value_of_oauth_token_derived_from_spotify_api"
@@ -34,7 +35,8 @@ ctrl + s
 
 ### 5. Access the token from your code
 
-. import os
+1. import os
+2. Retrieve the value of auth_token environment variable using the os module and store in a variable
 
 ```
 authorization_token = os.environ["AUTH_TOKEN"]
