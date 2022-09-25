@@ -7,10 +7,14 @@
 ![image](https://user-images.githubusercontent.com/85394343/192130651-380af8b4-f05b-4727-ad8d-208c128ee9c9.png)
 
 ### 3. On the Get Artist's Albums interface, scroll down and select Get token option
-![image](https://user-images.githubusercontent.com/85394343/192130730-ca421182-4d4b-4d18-bac2-a988e25e578a.png)
+![image](https://user-images.githubusercontent.com/85394343/192131226-7c694532-e92a-462d-a94c-251b3c3b4318.png)
 
 ### 4. On the scope tab proceed with Request token
 ![image](https://user-images.githubusercontent.com/85394343/192130754-e8052f81-710b-448d-b109-412654339bb6.png)
+
+
+## 5. You will be prompted to log in
+![image](https://user-images.githubusercontent.com/85394343/192131264-20cbc84f-f315-4d66-9c2d-3abaeb5a671a.png)
 
 ### 5. You will be required to log in
 ![log in process](https://user-images.githubusercontent.com/85394343/192131117-b03abd5d-9c6a-40c6-b91c-774a32443e09.png)
