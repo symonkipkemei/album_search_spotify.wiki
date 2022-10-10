@@ -41,3 +41,4 @@ ctrl + s
 ```
 authorization_token = os.environ["AUTH_TOKEN"]
 ```
+### 6. close and reactivate the virtual envirnoment
